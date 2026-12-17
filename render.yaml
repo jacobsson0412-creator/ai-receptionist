@@ -1,0 +1,26 @@
+# Render "Blueprint": tells render.com how to run the SMS webhook in the cloud.
+services:
+  - type: web
+    name: ai-telefonist
+    runtime: python
+    region: frankfurt
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --chdir app sms_webhook:app --bind 0.0.0.0:$PORT
+    healthCheckPath: /
+    envVars:
+      - key: ELKS_API_USERNAME
+        sync: false
+      - key: ELKS_API_PASSWORD
+        sync: false
+      - key: TRADESPERSON_PHONE
+        sync: false
+      - key: ELEVENLABS_WEBHOOK_SECRET
+        sync: false
+      - key: SMS_FROM
+        value: GbgRor
+      - key: DEMO_MODE
+        value: "true"
+      - key: FIRM_NAME
+        value: Göteborgs Rör
+      - key: TRADESPERSON_NAME
+        value: Andreas

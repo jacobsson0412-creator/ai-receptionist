@@ -1,0 +1,60 @@
+{
+  "type": "post_call_transcription",
+  "event_timestamp": 1765641600,
+  "data": {
+    "agent_id": "agent_demo",
+    "conversation_id": "conv_demo",
+    "status": "done",
+    "transcript": [
+      {
+        "role": "agent",
+        "message": "Hej, du har kommit till Göteborgs Rör. Hantverkarna är ute på jobb just nu, men jag kan ta ditt ärende så ringer de upp dig. Vad gäller det?",
+        "time_in_call_secs": 0
+      },
+      {
+        "role": "user",
+        "message": "Hej, det läcker under diskbänken, det droppar ganska mycket.",
+        "time_in_call_secs": 6
+      }
+    ],
+    "analysis": {
+      "call_successful": "success",
+      "transcript_summary": "Läckage under diskbänk, droppar mycket. Kunden har stängt av vattnet under bänken.",
+      "data_collection_results": {
+        "namn": {
+          "data_collection_id": "namn",
+          "value": "Anna Svensson"
+        },
+        "adress": {
+          "data_collection_id": "adress",
+          "value": "Linnégatan 12, Göteborg"
+        },
+        "arende": {
+          "data_collection_id": "arende",
+          "value": "Läckage under diskbänk"
+        },
+        "akut": {
+          "data_collection_id": "akut",
+          "value": true
+        },
+        "nar_ringa": {
+          "data_collection_id": "nar_ringa",
+          "value": "Så snart som möjligt"
+        },
+        "tid_1": {
+          "data_collection_id": "tid_1",
+          "value": "tisdag förmiddag"
+        },
+        "tid_2": {
+          "data_collection_id": "tid_2",
+          "value": "onsdag eftermiddag"
+        }
+      }
+    },
+    "conversation_initiation_client_data": {
+      "dynamic_variables": {
+        "system__caller_id": "+46701234567"
+      }
+    }
+  }
+}
